@@ -4,7 +4,7 @@
 
 ### Full-Stack Software & AI Engineer
 
-**Building practical, scalable and problem-solving software for Africa, Australia and beyond.**
+**Building practical, scalable and problem-solving software for Africa, Australia and globally.**
 
 <br>
 
@@ -24,7 +24,7 @@
 
 ## 👨🏽‍💻 About Me
 
-I'm **Dominic Kisioya**, a Full-Stack Software & AI Engineer who designs, builds and deploys AI-powered web applications end to end, from React interfaces and Node.js APIs to PostgreSQL databases, LLM integrations and M-Pesa payments. I focus on reliable, well-tested software that solves real business problems for users across Africa and Australia.
+I'm **Dominic Kisioya**, a Full-Stack Software & AI Engineer who designs, builds and deploys AI-powered web applications end to end, from React interfaces and Node.js APIs to PostgreSQL databases, LLM integrations and M-Pesa payments. I focus on reliable, well-tested software that solves real business problems for users across Africa, Australia and globally.
 
 **Core expertise:**
 
@@ -37,7 +37,7 @@ I'm **Dominic Kisioya**, a Full-Stack Software & AI Engineer who designs, builds
 
 My background in **business, data analytics, procurement and supply chain** means I don't just write code: I understand the operational and business problems that software needs to solve.
 
-> 🎯 **Mission:** Build useful technology products with global reach while solving practical challenges across Africa and Australia.
+> 🎯 **Mission:** Build useful technology products that solve practical challenges across Africa, Australia and globally.
 
 ---
 
