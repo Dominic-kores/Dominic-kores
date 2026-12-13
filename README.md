@@ -14,6 +14,10 @@
 ![Africa](https://img.shields.io/badge/AFRICA_FIRST-FF6D00?style=for-the-badge)
 ![Open to Work](https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-2E7D32?style=for-the-badge)
 
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dominic-kisioya-6b21b613b/)
+
 </div>
 
 ---
@@ -176,5 +180,7 @@ const dominic = {
 <div align="center">
 
 ### 🤝 Let's build something useful together
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominic_Kisioya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dominic-kisioya-6b21b613b/)
 
 </div>
